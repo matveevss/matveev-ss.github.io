@@ -15,3 +15,42 @@
 .camera-support__button:hover,.camera-support__button:focus{background:#116748;color:#fff!important}
 .camera-support .camera-support__fineprint{font-size:.78rem;opacity:.7;line-height:1.5;margin:1rem 0 0}
 @media(max-width:420px){.camera-support{padding:1rem}.camera-support__amounts strong{font-size:1.3rem}.camera-support__goal strong{font-size:1rem}.camera-support__bottom{font-size:.72rem}}
+
+
+/* Оформление блока QR-кода */
+.camera-support__qr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 16px 12px;
+}
+
+/* Заголовок */
+.camera-support__qr-title {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* Изображение */
+.camera-support__qr img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0;
+}
+
+/* Подпись */
+.camera-support__qr-caption {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
+    opacity: .7;
+}
